@@ -1,0 +1,27 @@
+XGBoost - 5-fold CV (train set)
+ACC : 0.9657 ± 0.0043
+PREC: 0.9673 ± 0.0060
+REC : 0.9640 ± 0.0063
+F1  : 0.9656 ± 0.0043
+ROC : 0.9937 ± 0.0014
+
+XGBoost - Test set results
+Accuracy : 0.9669
+Precision: 0.9598
+Recall   : 0.9745
+F1-score : 0.9671
+ROC-AUC  : 0.9941
+
+Confusion matrix:
+[[1809   77]
+ [  48 1838]]
+
+Classification report:
+              precision    recall  f1-score   support
+
+           0       0.97      0.96      0.97      1886
+           1       0.96      0.97      0.97      1886
+
+    accuracy                           0.97      3772
+   macro avg       0.97      0.97      0.97      3772
+weighted avg       0.97      0.97      0.97      3772

@@ -1,0 +1,27 @@
+Random Forest - 5-fold CV (train set)
+ACC : 0.9632 ± 0.0048
+PREC: 0.9652 ± 0.0069
+REC : 0.9611 ± 0.0062
+F1  : 0.9631 ± 0.0047
+ROC : 0.9926 ± 0.0012
+
+Random Forest - Test set results
+Accuracy : 0.9647
+Precision: 0.9625
+Recall   : 0.9671
+F1-score : 0.9648
+ROC-AUC  : 0.9935
+
+Confusion matrix:
+[[1815   71]
+ [  62 1824]]
+
+Classification report:
+              precision    recall  f1-score   support
+
+           0       0.97      0.96      0.96      1886
+           1       0.96      0.97      0.96      1886
+
+    accuracy                           0.96      3772
+   macro avg       0.96      0.96      0.96      3772
+weighted avg       0.96      0.96      0.96      3772

@@ -1,0 +1,27 @@
+Voting Classifier (LR + RF + MLP) - 5-fold CV (train set)
+ACC : 0.9576 ± 0.0049
+PREC: 0.9621 ± 0.0089
+REC : 0.9527 ± 0.0048
+F1  : 0.9574 ± 0.0048
+ROC : 0.9919 ± 0.0018
+
+Voting Classifier - Test set results
+Accuracy : 0.9629
+Precision: 0.9624
+Recall   : 0.9634
+F1-score : 0.9629
+ROC-AUC  : 0.9931
+
+Confusion matrix:
+[[1815   71]
+ [  69 1817]]
+
+Classification report:
+              precision    recall  f1-score   support
+
+           0       0.96      0.96      0.96      1886
+           1       0.96      0.96      0.96      1886
+
+    accuracy                           0.96      3772
+   macro avg       0.96      0.96      0.96      3772
+weighted avg       0.96      0.96      0.96      3772

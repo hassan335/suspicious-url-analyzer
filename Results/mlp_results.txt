@@ -1,0 +1,27 @@
+MLP (Neural Network) - 5-fold CV (train set)
+ACC : 0.9505 ± 0.0081
+PREC: 0.9536 ± 0.0124
+REC : 0.9472 ± 0.0065
+F1  : 0.9504 ± 0.0079
+ROC : 0.9873 ± 0.0029
+
+MLP - Test set results
+Accuracy : 0.9597
+Precision: 0.9563
+Recall   : 0.9634
+F1-score : 0.9599
+ROC-AUC  : 0.9908
+
+Confusion matrix:
+[[1803   83]
+ [  69 1817]]
+
+Classification report:
+              precision    recall  f1-score   support
+
+           0       0.96      0.96      0.96      1886
+           1       0.96      0.96      0.96      1886
+
+    accuracy                           0.96      3772
+   macro avg       0.96      0.96      0.96      3772
+weighted avg       0.96      0.96      0.96      3772

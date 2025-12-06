@@ -1,0 +1,27 @@
+Logistic Regression - 5-fold CV (train set)
+ACC : 0.9455 ± 0.0055
+PREC: 0.9480 ± 0.0074
+REC : 0.9428 ± 0.0056
+F1  : 0.9454 ± 0.0055
+ROC : 0.9848 ± 0.0024
+
+Logistic Regression - Test set results
+Accuracy : 0.9427
+Precision: 0.9451
+Recall   : 0.9401
+F1-score : 0.9426
+ROC-AUC  : 0.9851
+
+Confusion matrix:
+[[1783  103]
+ [ 113 1773]]
+
+Classification report:
+              precision    recall  f1-score   support
+
+           0       0.94      0.95      0.94      1886
+           1       0.95      0.94      0.94      1886
+
+    accuracy                           0.94      3772
+   macro avg       0.94      0.94      0.94      3772
+weighted avg       0.94      0.94      0.94      3772
