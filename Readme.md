@@ -124,7 +124,7 @@ Suspicious-Url-Analyzer/Data/Testing.parquet
 
 From the project root:
 
-python Code/dataset_a_pipeline.py
+python Code/Code.py
 
 
 What the script does end-to-end:
@@ -213,7 +213,7 @@ Save a confusion matrix plot to Results/.
 
 Outputs
 
-After running dataset_a_pipeline.py, you should see:
+After running Code.py, you should see:
 
 5.1 Terminal output
 
@@ -280,7 +280,7 @@ There are two main ways to test that everything works.
 
 Run:
 
-python Code/dataset_a_pipeline.py
+python Code/Code.py
 
 Confirm that:
 
@@ -308,7 +308,7 @@ Unicode / path issues on Windows
 Fix: run from a simple path (no special characters) or use quotes, for example:
 
 cd "C:\path\to\Suspicious-Url-Analyzer"
-python Code\dataset_a_pipeline.py
+python Code\Code.py
 
 
 Citation / Academic Use
